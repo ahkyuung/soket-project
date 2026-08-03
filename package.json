@@ -1,0 +1,13 @@
+{
+  "name": "soket-project",
+  "private": true,
+  "packageManager": "yarn@4.5.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "yarn workspace client dev",
+    "dev:server": "yarn workspace server dev"
+  }
+}
