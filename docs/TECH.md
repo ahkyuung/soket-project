@@ -12,7 +12,7 @@
 | 무엇 | 닉네임 로그인 → 실시간 채팅 (브로드캐스트, 접속자 수, 히스토리) |
 | 왜 | socket.io 같은 라이브러리가 숨겨주는 것들을 직접 구현하며 소켓을 이해 |
 | 구조 | Yarn 4 workspaces 모노레포 — `client`(React) + `server`(Express) |
-| 저장소 | https://github.com/ahkyuung/soket-project (private) |
+| 저장소 | https://github.com/ahkyuung/soket-project |
 
 ### 실행
 
@@ -22,7 +22,8 @@ yarn dev:client   # React,             http://localhost:5173
 ```
 
 브라우저 창 2개를 다른 닉네임으로 열면: 실시간 채팅, 접속자 수 갱신,
-서버 재시작 시 `재연결 중… → 연결됨` 상태 전환을 눈으로 확인할 수 있다.
+서버를 끄면 `재연결 중…` 상태 전환을 눈으로 확인할 수 있다.
+(세션이 메모리에 있어 서버를 재시작하면 토큰이 무효 → `4401`로 끊기고 로그인 화면으로 돌아간다.)
 
 ### 파일 맵
 
